@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Minnoş</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
+<meta name="description" content="Kendi minik kızını büyüt: besle, yıka, uyut, giydir, oyna.">
+<meta name="robots" content="noindex">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Minnoş">
+<meta name="theme-color" content="#f3a9a4">
+<meta property="og:title" content="Minnoş"><meta property="og:description" content="Kapında seni bekleyen minik biri var."><meta property="og:image" content="https://sinansahincandan.github.io/minnos/assets/kapak.jpg">
+<link rel="apple-touch-icon" href="assets/icon-180.png"><link rel="icon" href="assets/icon-180.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="gl"></canvas><canvas id="fx"></canvas>
+<div id="load"><b>Minnoş</b><span>Oda hazırlanıyor</span></div>
+<header id="hud" hidden>
+  <button id="card" aria-label="Büyüme günlüğü"><b id="nm"></b><span id="ag"></span><i><u id="gp"></u></i></button>
+  <div id="right"><span id="coins"><svg viewBox="0 0 24 24"><path d="M12 2.2l2.9 6.2 6.8.8-5 4.7 1.3 6.7L12 17.3l-6 3.3 1.3-6.7-5-4.7 6.8-.8z"/></svg><b id="cn">0</b></span>
+  <button id="bcam" class="rb" aria-label="Fotoğraf çek"><svg viewBox="0 0 24 24"><path d="M9 4l-1.6 2.4H4.6A2.6 2.6 0 0 0 2 9v8.4A2.6 2.6 0 0 0 4.6 20h14.8a2.6 2.6 0 0 0 2.6-2.6V9a2.6 2.6 0 0 0-2.6-2.6h-2.8L15 4z"/><circle cx="12" cy="12.8" r="4.1" class="hole"/></svg></button>
+  <button id="bset" class="rb" aria-label="Ayarlar"><svg viewBox="0 0 24 24"><circle cx="5" cy="12" r="2.4"/><circle cx="12" cy="12" r="2.4"/><circle cx="19" cy="12" r="2.4"/></svg></button></div>
+</header>
+<div id="say" aria-live="polite"></div>
+<button id="wish" aria-label="İstek"><img alt=""></button>
+<div id="toast" role="status"></div>
+<div id="game" hidden><b id="gs">0</b><i><u id="gt"></u></i></div>
+<nav id="dock" hidden></nav>
+<section id="sheet"></section>
+<div id="modal"></div>
+<div id="flash"></div>
+<img id="ghost" alt="">
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
