@@ -7,3 +7,5 @@ Kayıt yalnızca oynayan kişinin telefonunda tutulur, hiçbir sunucuya veri git
 Bu depo yayınlanan paketi içerir: `m/` klasöründeki dosyalar kaynaktan toplanıp küçültülmüştür.
 
 Üçüncü taraf: three.js (MIT), Baloo 2 yazı tipi (OFL). Lisans metinleri `LISANS.txt` içinde.
+
+Bebek ve çocuk sesleri freesound.org kayıtlarından kesildi, hepsi CC0 (kamu malı). Öteki sesler ve müzik kodla üretiliyor.
