@@ -1,4 +1,4 @@
-const SURUM='569aaf5746',L={"icon-180.png":"65d39bb21c76464d","icon-192.png":"af2830a12e4129a4","icon-512.png":"d166a71e55454ba6","./":"11d3f520db557296","m/bebek-6e6304fa.m4a":"6e6304fa316821ad","m/oyun-QSSVITOF.js":"03b4a81fea49f444","m/stil-ENDCVI5V.css":"2ca04b918d21daf9","m/uc-08fd7545.js":"08fd7545d13d2c7f","m/y-NMWLO47D.woff2":"b1d0b44393e23159","m/y-NOCLNHFC.woff2":"082633fe6748c46f"};
+const SURUM='1d3137fcf4',L={"icon-180.png":"65d39bb21c76464d","icon-192.png":"af2830a12e4129a4","icon-512.png":"d166a71e55454ba6","./":"977bdec24c99dd48","m/bebek-6e6304fa.m4a":"6e6304fa316821ad","m/oyun-YJVLFY7X.js":"239412b7f5d346cf","m/stil-7K7OPROZ.css":"13dcae9097a44142","m/uc-08fd7545.js":"08fd7545d13d2c7f","m/y-NMWLO47D.woff2":"b1d0b44393e23159","m/y-NOCLNHFC.woff2":"082633fe6748c46f"};
 // SURUM ve L üstte, surum.mjs yazar. Tek sürüm = tek önbellek; sayfa hep aynı sürümün dosyalarını görür.
 const ON = 'mn2-', C = ON + SURUM, tam = u => new URL(u, self.registration.scope).href;
 const benim = k => (k.startsWith(ON) && k !== C) || k === 'minnos-1'; // aynı github.io kökünü paylaşan başka projelerin önbelleğine dokunma
